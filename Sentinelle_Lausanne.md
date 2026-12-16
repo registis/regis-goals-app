@@ -1,39 +1,26 @@
-# 🔭 Sentinelle Lausanne — Mise à jour du 2026-12-13
+# 🔭 Sentinelle Lausanne — Mise à jour du 2026-12-16
 
 **Déploiement Netlify :** ⏳ En attente de push GitHub ou déploiement auto — https://regis-goals-app.netlify.app
-**Événements trouvés :** 139 événements à venir
+**Événements trouvés :** 128 événements à venir
 
 ## ⚡ Cette semaine
 
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — dim 13 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-13)
-- 🎭 **Visite commentée – Modèle animal. 200 ans de photographie** — dim 13 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/visite-commentee-modele-animal-200-ans-de-photographie/?date=2026-12-13)
-- 🎵 **Sébastien Tellier** — dim 13 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20261213/sebastien-tellier-2/)
-- 👧 **Ateliers « Graines d’entrepreneurs »** *(nouveau)* — mer 23 sept — UNIL / Lausanne · lieu précis sur la fiche — [explore-unil.ch](https://www.explore-unil.ch/evenement/ateliers-graines-dentrepreneurs-2026-2027/)
-- 🎭 **Visite commentée – Magie et Design** — dim 13 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/visite-commentee-magie-et-design/)
-- 👧 **Atelier - 10 ans, c’est beaucoup ou c’est peu?** — dim 13 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-10-ans-cest-beaucoup-ou-cest-peu/)
-- 🏛️ **Café-philo Fribourg #45** — dim 13 déc — Grand-Rue 67, 1700 Fribourg, Suisse — [cafe-philo.ch](https://www.cafe-philo.ch/event-details/cafe-philo-fribourg-45)
-- 🎾 **Soirée du club — Squash Lausanne** — dim 13 déc — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — lun 14 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-14)
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — mar 15 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-15)
-- 🗼 **Foucault aujourd’hui** — mar 15 déc — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/foucault-aujourdhui)
-- 🗼 **Le corps dans tous ses états** — mar 15 déc — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/le-corps-dans-tous-ses-etats)
-- 🗼 **L’historien face à l’animal : l’exemple du Moyen Âge** — mar 15 déc — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/lhistorien-face-a-lanimal-lexemple-du-moyen-age)
-- 🗼 **Penser d’ailleurs** — mar 15 déc — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/penser-dailleurs)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — mer 16 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-16)
 - 🎵 **Alex Breahna** — mer 16 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20261216/alex-breahna/)
+- 👧 **Ateliers « Graines d’entrepreneurs »** *(nouveau)* — mer 23 sept — UNIL / Lausanne · lieu précis sur la fiche — [explore-unil.ch](https://www.explore-unil.ch/evenement/ateliers-graines-dentrepreneurs-2026-2027/)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — jeu 17 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-17)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — ven 18 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-18)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — sam 19 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-19)
 - 🎵 **The Black Silk Burlesque Show 2026** — sam 19 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/evenements/20261219/the-black-silk-burlesque-show-2026/)
-
-## 📅 Prochainement
-
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — dim 20 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-20)
 - 🎭 **Visite commentée – Magie et Design** — dim 20 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/visite-commentee-magie-et-design/)
 - 🎭 **Atelier impression monotype – Magie et Design** — dim 20 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-impression-monotype-magie-et-design/)
 - 🎾 **Soirée du club — Squash Lausanne** — dim 20 déc — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — lun 21 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-21)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — mar 22 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-22)
+
+## 📅 Prochainement
+
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — mer 23 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-23)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — jeu 24 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-24)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — ven 25 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-25)
@@ -58,6 +45,7 @@
 - 🎭 **Spectacle de magie avec Marco Smacchia** — jeu 7 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/spectacle-de-magie-avec-marco-smacchia/)
 - 🎭 **Visite commentée – Magie et Design** — dim 10 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/visite-commentee-magie-et-design/)
 - 🎭 **Atelier films magiques en stop motion – Magie et Design** — dim 10 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-films-magiques-en-stop-motion-magie-et-design/)
+- 🎾 **Soirée du club — Squash Lausanne** — dim 10 janv — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
 - 🗼 **La rhétorique : savoir convaincre et décrypter les discours** — mar 12 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/la-rhetorique-savoir-convaincre-et-decrypter-les-discours)
 - 🗼 **L’humanisme hypermoderne** — mar 12 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/lhumanisme-hypermoderne)
 - 🗼 **Penser la condition historique** — mar 12 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/penser-la-condition-historique)
@@ -145,6 +133,7 @@
 - 🎵 **OVERKILL** — mar 2 nov — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20271102/overkill/)
 - 🎵 **Pleymo** — ven 12 nov — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20271112/pleymo/)
 - 🎵 **LinLin** — jeu 25 nov — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20271125/linlin/)
+- 🎵 **Bon Entendeur** — jeu 2 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20271202/bon-entendeur-2/)
 - 🎵 **Ensemble!!!** — ven 3 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20271203/ensemble/)
 - 🎵 **Izïa** — mer 8 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20271208/izia/)
 
