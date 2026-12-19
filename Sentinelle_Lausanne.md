@@ -1,34 +1,27 @@
-# 🔭 Sentinelle Lausanne — Mise à jour du 2026-12-16
+# 🔭 Sentinelle Lausanne — Mise à jour du 2026-12-19
 
 **Déploiement Netlify :** ⏳ En attente de push GitHub ou déploiement auto — https://regis-goals-app.netlify.app
-**Événements trouvés :** 128 événements à venir
+**Événements trouvés :** 125 événements à venir
 
 ## ⚡ Cette semaine
 
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — mer 16 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-16)
-- 🎵 **Alex Breahna** — mer 16 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20261216/alex-breahna/)
-- 👧 **Ateliers « Graines d’entrepreneurs »** *(nouveau)* — mer 23 sept — UNIL / Lausanne · lieu précis sur la fiche — [explore-unil.ch](https://www.explore-unil.ch/evenement/ateliers-graines-dentrepreneurs-2026-2027/)
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — jeu 17 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-17)
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — ven 18 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-18)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — sam 19 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-19)
 - 🎵 **The Black Silk Burlesque Show 2026** — sam 19 déc — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/evenements/20261219/the-black-silk-burlesque-show-2026/)
+- 👧 **Ateliers « Graines d’entrepreneurs »** *(nouveau)* — mer 23 sept — UNIL / Lausanne · lieu précis sur la fiche — [explore-unil.ch](https://www.explore-unil.ch/evenement/ateliers-graines-dentrepreneurs-2026-2027/)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — dim 20 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-20)
-- 🎭 **Visite commentée – Magie et Design** — dim 20 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/visite-commentee-magie-et-design/)
-- 🎭 **Atelier impression monotype – Magie et Design** — dim 20 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-impression-monotype-magie-et-design/)
 - 🎾 **Soirée du club — Squash Lausanne** — dim 20 déc — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — lun 21 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-21)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — mar 22 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-22)
-
-## 📅 Prochainement
-
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — mer 23 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-23)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — jeu 24 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-24)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — ven 25 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-25)
+
+## 📅 Prochainement
+
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — sam 26 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-26)
 - 🎭 **Atelier cartes de vœux - Magie et Design** — sam 26 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-cartes-de-voeux-magie-et-design/)
 - 👧 **Atelier tout public – Nos liens** — dim 27 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/atelier-tout-public-nos-liens/?date=2026-12-27)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — dim 27 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-27)
-- 🎭 **Atelier cartes de vœux - Magie et Design** — dim 27 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-cartes-de-voeux-magie-et-design/)
 - 🎾 **Soirée du club — Squash Lausanne** — dim 27 déc — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — lun 28 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-28)
 - 🎭 **Atelier cartes de vœux - Magie et Design** — lun 28 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-cartes-de-voeux-magie-et-design/)
@@ -42,15 +35,19 @@
 - 🗼 **Philosopher avec Cyrano** — mar 5 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/philosopher-avec-cyrano)
 - 🗼 **Platon** — mar 5 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/platon)
 - 👧 **Les minus au musée – Magie et Design** — mer 6 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/les-minus-au-musee-magie-et-design/)
-- 🎭 **Spectacle de magie avec Marco Smacchia** — jeu 7 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/spectacle-de-magie-avec-marco-smacchia/)
+- 👧 **Spectacle de magie avec Marco Smacchia – Magie et Design** *(nouveau)* — jeu 7 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/spectacle-de-magie-avec-marco-smacchia/)
 - 🎭 **Visite commentée – Magie et Design** — dim 10 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/visite-commentee-magie-et-design/)
-- 🎭 **Atelier films magiques en stop motion – Magie et Design** — dim 10 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-films-magiques-en-stop-motion-magie-et-design/)
+- 👧 **Atelier films magiques en stop motion – Magie et Design** *(nouveau)* — dim 10 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-films-magiques-en-stop-motion-magie-et-design/)
 - 🎾 **Soirée du club — Squash Lausanne** — dim 10 janv — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
 - 🗼 **La rhétorique : savoir convaincre et décrypter les discours** — mar 12 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/la-rhetorique-savoir-convaincre-et-decrypter-les-discours)
 - 🗼 **L’humanisme hypermoderne** — mar 12 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/lhumanisme-hypermoderne)
 - 🗼 **Penser la condition historique** — mar 12 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/penser-la-condition-historique)
 - 🗼 **Philosophie de la monnaie : l’origine des espèces !** — mar 12 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/philosophie-de-la-monnaie)
 - 🎵 **Marguerite** — sam 16 janv — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20270116/marguerite/)
+- 👧 **Visite en famille – Visite commentée - Modèle animal** — dim 17 janv — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/dimanche-en-famille/?date=2027-01-17)
+- 🎭 **Projection du film Houdini au Cinéma CityClub** — dim 17 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/projection-du-film-houdini-au-cinema-cityclub/)
+- 🎭 **Visite commentée – Magie et Design** — dim 17 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/visite-commentee-magie-et-design/)
+- 👧 **Atelier impression monotype – Magie et Design** — dim 17 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-impression-monotype-magie-et-design/)
 - 🎭 **Ada Lovelace, le soulèvement des machines** — mar 19 janv — UNIL / Lausanne · lieu précis sur la fiche — [explore-unil.ch](https://www.explore-unil.ch/evenement/ada-lovelace-le-soulevement-des-machines/)
 - 🗼 **À quoi bon la littérature ?** — mar 19 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/a-quoi-bon-la-litterature)
 - 🗼 **Du génie à l’algorithme : les métamorphoses de l’artiste** — mar 19 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/du-genie-a-lalgorithme)
