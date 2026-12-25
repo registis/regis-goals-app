@@ -1,15 +1,12 @@
-# 🔭 Sentinelle Lausanne — Mise à jour du 2026-12-22
+# 🔭 Sentinelle Lausanne — Mise à jour du 2026-12-25
 
 **Déploiement Netlify :** ⏳ En attente de push GitHub ou déploiement auto — https://regis-goals-app.netlify.app
-**Événements trouvés :** 122 événements à venir
+**Événements trouvés :** 123 événements à venir
 
 ## ⚡ Cette semaine
 
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — mar 22 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-22)
-- 👧 **Ateliers « Graines d’entrepreneurs »** *(nouveau)* — mer 23 sept — UNIL / Lausanne · lieu précis sur la fiche — [explore-unil.ch](https://www.explore-unil.ch/evenement/ateliers-graines-dentrepreneurs-2026-2027/)
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — mer 23 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-23)
-- 🎭 **Projections XXL – Photo Elysée × ECAL** — jeu 24 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-24)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — ven 25 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-25)
+- 👧 **Ateliers « Graines d’entrepreneurs »** *(nouveau)* — mer 23 sept — UNIL / Lausanne · lieu précis sur la fiche — [explore-unil.ch](https://www.explore-unil.ch/evenement/ateliers-graines-dentrepreneurs-2026-2027/)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — sam 26 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-26)
 - 🎭 **Atelier cartes de vœux - Magie et Design** — sam 26 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-cartes-de-voeux-magie-et-design/)
 - 👧 **Atelier tout public – Nos liens** — dim 27 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/atelier-tout-public-nos-liens/?date=2026-12-27)
@@ -17,13 +14,13 @@
 - 🎾 **Soirée du club — Squash Lausanne** — dim 27 déc — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — lun 28 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-28)
 - 🎭 **Atelier cartes de vœux - Magie et Design** — lun 28 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-cartes-de-voeux-magie-et-design/)
-
-## 📅 Prochainement
-
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — mar 29 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-29)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — mer 30 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-30)
 - 🎭 **Atelier cartes de vœux - Magie et Design** — mer 30 déc — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-cartes-de-voeux-magie-et-design/)
 - 🎭 **Projections XXL – Photo Elysée × ECAL** — jeu 31 déc — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/projections-xxl-photo-elysee-x-ecal-5/?date=2026-12-31)
+
+## 📅 Prochainement
+
 - 🎾 **Soirée du club — Squash Lausanne** — dim 3 janv — Squash Lausanne · lieu et inscription sur le site — [squashlausanne.ch](https://www.squashlausanne.ch/activit%C3%A9s)
 - 🗼 **À quoi bon la littérature ?** — mar 5 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/a-quoi-bon-la-litterature)
 - 🗼 **Du génie à l’algorithme : les métamorphoses de l’artiste** — mar 5 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/du-genie-a-lalgorithme)
@@ -50,7 +47,11 @@
 - 🗼 **Philosopher avec Cyrano** — mar 19 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/philosopher-avec-cyrano)
 - 🗼 **Platon** — mar 19 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/platon)
 - 🎭 **Visite commentée – visite improvisée avec la Cie du Cachot** — jeu 21 janv — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/visite-commentee-visite-improvisee-avec-la-cie-du-cachot/?date=2027-01-21)
+- 🎭 **Atelier – Wikipédia avec les sans pagEs** — dim 24 janv — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/atelier-wikipedia-avec-les-sans-pages/?date=2027-01-24)
+- 🎭 **Visite commentée – Modèle animal** — dim 24 janv — Photo Elysée, Plateforme 10, Lausanne — [elysee.ch](https://elysee.ch/evenements/visite-commentee-modele-animal-200-ans-de-photographie/?date=2027-01-24)
 - 🎵 **Altın Gün** — dim 24 janv — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20270124/altin-gun-2/)
+- 🎭 **Visite commentée – Magie et Design** — dim 24 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/visite-commentee-magie-et-design/)
+- 👧 **Atelier films magiques en stop motion – Magie et Design** — dim 24 janv — mudac, Plateforme 10, Lausanne — [mudac.ch](https://mudac.ch/events/atelier-films-magiques-en-stop-motion-magie-et-design/)
 - 🎵 **Milla** — mar 26 janv — Les Docks, Lausanne — [docks.ch](https://www.docks.ch/evenement/concerts/20270126/milla/)
 - 🗼 **La rhétorique : savoir convaincre et décrypter les discours** — mar 26 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/la-rhetorique-savoir-convaincre-et-decrypter-les-discours)
 - 🗼 **L’humanisme hypermoderne** — mar 26 janv — 35 bis rue de Sèvres, Paris 6e / Zoom — [lesmardisdelaphilo.com](https://www.lesmardisdelaphilo.com/cycle-de-conference/lhumanisme-hypermoderne)
